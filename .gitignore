@@ -1,0 +1,5 @@
+# o instalador vai para as Releases, nunca para o git
+*.exe
+*.zip
+*.sha256
+*.log
