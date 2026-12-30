@@ -59,7 +59,7 @@ Gratuito para uso não comercial (pesquisa, ensino, uso pessoal, instituições 
 
 As licenças das bibliotecas de terceiros embutidas no pacote compilado acompanham a pasta `licencas\` dentro do `.zip` (nenhum componente GPL/AGPL é redistribuído no pacote).
 
-Required Notice: Copyright Luiz Dione Barbosa De-Melo (https://github.com/luizdione/LILO_assistente_pessoal)
+Required Notice: Copyright Luiz Dione Barbosa De-Melo (https://github.com/luizdione/Software_LILO_assistente_pessoal)
 
 Produto independente, sem vínculo com as empresas citadas. As marcas pertencem a seus donos e indicam apenas compatibilidade.
 
